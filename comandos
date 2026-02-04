@@ -1,0 +1,10 @@
+-Actualizar dependencias 
+-composer update phpdocumentor/reflection-docblock
+-Limpiar cache 
+php bin/console cache:clear
+-Cambiar a esta version porque composer me trae la version 6.0 y no es compatible se usa la 5.3
+composer require phpdocumentor/reflection-docblock:^5.3 --with-all-dependencies --no-scripts
+
+//comandos symfony
+-iniciar servidor local
+symfony server:start

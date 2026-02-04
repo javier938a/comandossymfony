@@ -1,0 +1,13 @@
+-Crea una base de datos
+php bin/console doctrine database:create
+-crear la tabla usuario
+php bin/console make:user
+-crear otra tabla 
+php bin/console make:entity
+-Agrega nuevos campos a una tabla
+php bin/console make:entity User
+-generar el squema o lo equivalente a migrate en python
+php bin/console doctrine:schema:update
+-crear un controlador
+php bin/console make:controller
+

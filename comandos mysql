@@ -1,0 +1,11 @@
+-entrar a mysql usando xampserver
+/opt/lampp# /opt/lampp/bin/mysql -u root -p
+-Cambiando contraseña de mysql en xampp server
+CREATE USER 'frikyland'@'localhost' IDENTIFIED BY '123';
+-Agregando privilegios  a usuario de tal manera que tenga total control
+-sobre mi base de satos
+GRANT ALL PRIVILEGES ON * . * TO 'frikyland'@'localhost';
+-Escribiendo los privilegios
+FLUSH PRIVILEGES;
+-SALIENDO DE LA BASE DE DATOS
+exit
